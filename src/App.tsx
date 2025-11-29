@@ -1,6 +1,6 @@
-import React, { useState, useMemo } from 'react';
+import { useState, useMemo } from 'react';
 import drinksData from './data/drinks.json';
-import { Drink, Ingredient } from './types';
+import { Ingredient } from './types';
 import { PantryInput } from './components/PantryInput';
 import { DrinkCard } from './components/DrinkCard';
 import { motion } from 'framer-motion';
