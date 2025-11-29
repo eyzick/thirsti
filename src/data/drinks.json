@@ -1,0 +1,731 @@
+[
+    {
+      "name": "Margarita",
+      "liquorType": "Tequila",
+      "ingredients": [
+        { "ingredient": "Tequila", "amount": "2 oz" },
+        { "ingredient": "Triple Sec", "amount": "1 oz" },
+        { "ingredient": "Lime Juice", "amount": "1 oz" },
+        { "ingredient": "Salt", "amount": "For rimming glass" }
+      ],
+      "instructions": "Shake tequila, triple sec, and lime juice with ice. Strain into a salt-rimmed rocks glass with fresh ice."
+    },
+    {
+      "name": "Mojito",
+      "liquorType": "Rum",
+      "ingredients": [
+        { "ingredient": "White Rum", "amount": "2 oz" },
+        { "ingredient": "Lime Juice", "amount": "1 oz" },
+        { "ingredient": "Sugar", "amount": "2 tsp" },
+        { "ingredient": "Mint Leaves", "amount": "10 leaves" },
+        { "ingredient": "Soda Water", "amount": "Top up" }
+      ],
+      "instructions": "Muddle mint, sugar, and lime juice. Add rum and ice, then top with soda water and stir."
+    },
+    {
+      "name": "Old Fashioned",
+      "liquorType": "Whiskey",
+      "ingredients": [
+        { "ingredient": "Bourbon or Rye", "amount": "2 oz" },
+        { "ingredient": "Sugar Cube", "amount": "1 cube" },
+        { "ingredient": "Angostura Bitters", "amount": "2 dashes" },
+        { "ingredient": "Orange Peel", "amount": "For garnish" }
+      ],
+      "instructions": "Muddle sugar and bitters, add whiskey and ice, and stir until chilled. Garnish with orange peel."
+    },
+    {
+      "name": "Cosmopolitan",
+      "liquorType": "Vodka",
+      "ingredients": [
+        { "ingredient": "Vodka", "amount": "1.5 oz" },
+        { "ingredient": "Triple Sec", "amount": "1 oz" },
+        { "ingredient": "Cranberry Juice", "amount": "0.5 oz" },
+        { "ingredient": "Lime Juice", "amount": "0.25 oz" }
+      ],
+      "instructions": "Shake all ingredients with ice and strain into a chilled martini glass."
+    },
+    {
+      "name": "Whiskey Sour",
+      "liquorType": "Whiskey",
+      "ingredients": [
+        { "ingredient": "Bourbon", "amount": "2 oz" },
+        { "ingredient": "Lemon Juice", "amount": "0.75 oz" },
+        { "ingredient": "Simple Syrup", "amount": "0.5 oz" },
+        { "ingredient": "Egg White", "amount": "Optional" }
+      ],
+      "instructions": "Shake all ingredients without ice, then shake again with ice. Strain into a rocks glass."
+    },
+    {
+      "name": "Pina Colada",
+      "liquorType": "Rum",
+      "ingredients": [
+        { "ingredient": "White Rum", "amount": "2 oz" },
+        { "ingredient": "Coconut Cream", "amount": "2 oz" },
+        { "ingredient": "Pineapple Juice", "amount": "4 oz" }
+      ],
+      "instructions": "Blend all ingredients with ice until smooth and pour into a chilled glass."
+    },
+    {
+      "name": "Manhattan",
+      "liquorType": "Whiskey",
+      "ingredients": [
+        { "ingredient": "Rye Whiskey", "amount": "2 oz" },
+        { "ingredient": "Sweet Vermouth", "amount": "1 oz" },
+        { "ingredient": "Angostura Bitters", "amount": "2 dashes" }
+      ],
+      "instructions": "Stir ingredients with ice and strain into a coupe glass. Garnish with a cherry."
+    },
+    {
+      "name": "Bloody Mary",
+      "liquorType": "Vodka",
+      "ingredients": [
+        { "ingredient": "Vodka", "amount": "2 oz" },
+        { "ingredient": "Tomato Juice", "amount": "4 oz" },
+        { "ingredient": "Lemon Juice", "amount": "0.5 oz" },
+        { "ingredient": "Worcestershire Sauce", "amount": "2 dashes" },
+        { "ingredient": "Hot Sauce", "amount": "1 dash" },
+        { "ingredient": "Celery Salt", "amount": "Pinch" },
+        { "ingredient": "Pepper", "amount": "Pinch" }
+      ],
+      "instructions": "Roll all ingredients back and forth with ice and strain into a tall glass. Garnish with celery."
+    },
+    {
+      "name": "Daiquiri",
+      "liquorType": "Rum",
+      "ingredients": [
+        { "ingredient": "White Rum", "amount": "2 oz" },
+        { "ingredient": "Lime Juice", "amount": "1 oz" },
+        { "ingredient": "Simple Syrup", "amount": "0.5 oz" }
+      ],
+      "instructions": "Shake with ice and strain into a chilled coupe."
+    },
+    {
+      "name": "Gin and Tonic",
+      "liquorType": "Gin",
+      "ingredients": [
+        { "ingredient": "Gin", "amount": "2 oz" },
+        { "ingredient": "Tonic Water", "amount": "4 oz" }
+      ],
+      "instructions": "Build in a highball glass over ice and garnish with lime."
+    },
+    {
+      "name": "Martini",
+      "liquorType": "Gin",
+      "ingredients": [
+        { "ingredient": "Gin", "amount": "2 oz" },
+        { "ingredient": "Dry Vermouth", "amount": "0.5 oz" }
+      ],
+      "instructions": "Stir ingredients with ice and strain into a chilled martini glass."
+    },
+    {
+      "name": "Mai Tai",
+      "liquorType": "Rum",
+      "ingredients": [
+        { "ingredient": "White Rum", "amount": "1 oz" },
+        { "ingredient": "Dark Rum", "amount": "1 oz" },
+        { "ingredient": "Lime Juice", "amount": "1 oz" },
+        { "ingredient": "Orange Curaçao", "amount": "0.5 oz" },
+        { "ingredient": "Orgeat Syrup", "amount": "0.5 oz" }
+      ],
+      "instructions": "Shake all ingredients except dark rum. Strain over ice and float dark rum on top."
+    },
+    {
+      "name": "Negroni",
+      "liquorType": "Gin",
+      "ingredients": [
+        { "ingredient": "Gin", "amount": "1 oz" },
+        { "ingredient": "Campari", "amount": "1 oz" },
+        { "ingredient": "Sweet Vermouth", "amount": "1 oz" }
+      ],
+      "instructions": "Stir with ice and strain into a rocks glass over ice. Garnish with orange peel."
+    },
+    {
+      "name": "Paloma",
+      "liquorType": "Tequila",
+      "ingredients": [
+        { "ingredient": "Tequila", "amount": "2 oz" },
+        { "ingredient": "Grapefruit Juice", "amount": "2 oz" },
+        { "ingredient": "Lime Juice", "amount": "0.5 oz" },
+        { "ingredient": "Soda Water", "amount": "Top up" }
+      ],
+      "instructions": "Build in a tall glass with ice and top with soda. Stir gently."
+    },
+    {
+      "name": "Sidecar",
+      "liquorType": "Cognac",
+      "ingredients": [
+        { "ingredient": "Cognac", "amount": "2 oz" },
+        { "ingredient": "Triple Sec", "amount": "1 oz" },
+        { "ingredient": "Lemon Juice", "amount": "0.75 oz" }
+      ],
+      "instructions": "Shake with ice and strain into a sugar-rimmed coupe."
+    },
+    {
+      "name": "Espresso Martini",
+      "liquorType": "Vodka",
+      "ingredients": [
+        { "ingredient": "Vodka", "amount": "1.5 oz" },
+        { "ingredient": "Coffee Liqueur", "amount": "1 oz" },
+        { "ingredient": "Espresso", "amount": "1 oz" }
+      ],
+      "instructions": "Shake vigorously with ice and strain into a martini glass."
+    },
+    {
+      "name": "Dark and Stormy",
+      "liquorType": "Rum",
+      "ingredients": [
+        { "ingredient": "Dark Rum", "amount": "2 oz" },
+        { "ingredient": "Ginger Beer", "amount": "4 oz" }
+      ],
+      "instructions": "Build in a highball glass with ice and garnish with lime."
+    },
+    {
+      "name": "Vodka Collins",
+      "liquorType": "Vodka",
+      "ingredients": [
+        { "ingredient": "Vodka", "amount": "2 oz" },
+        { "ingredient": "Lemon Juice", "amount": "1 oz" },
+        { "ingredient": "Simple Syrup", "amount": "0.5 oz" }
+      ],
+      "instructions": "Shake with ice and strain into a tall glass. Top with soda water."
+    },
+    {
+      "name": "French 75",
+      "liquorType": "Gin",
+      "ingredients": [
+        { "ingredient": "Gin", "amount": "1 oz" },
+        { "ingredient": "Lemon Juice", "amount": "0.5 oz" },
+        { "ingredient": "Simple Syrup", "amount": "0.5 oz" },
+        { "ingredient": "Champagne", "amount": "2 oz" }
+      ],
+      "instructions": "Shake all but Champagne, strain into a flute, and top with Champagne."
+    },
+    {
+      "name": "Tequila Sunrise",
+      "liquorType": "Tequila",
+      "ingredients": [
+        { "ingredient": "Tequila", "amount": "2 oz" },
+        { "ingredient": "Orange Juice", "amount": "4 oz" },
+        { "ingredient": "Grenadine", "amount": "0.5 oz" }
+      ],
+      "instructions": "Build tequila and orange juice over ice and slowly pour grenadine to sink."
+    },
+    {
+      "name": "Aviation",
+      "liquorType": "Gin",
+      "ingredients": [
+        { "ingredient": "Gin", "amount": "2 oz" },
+        { "ingredient": "Maraschino Liqueur", "amount": "0.5 oz" },
+        { "ingredient": "Crème de Violette", "amount": "0.25 oz" },
+        { "ingredient": "Lemon Juice", "amount": "0.25 oz" }
+      ],
+      "instructions": "Shake with ice and strain into a chilled coupe."
+    },
+    {
+      "name": "Rusty Nail",
+      "liquorType": "Scotch",
+      "ingredients": [
+        { "ingredient": "Scotch", "amount": "1.5 oz" },
+        { "ingredient": "Drambuie", "amount": "0.75 oz" }
+      ],
+      "instructions": "Stir with ice and strain into a rocks glass."
+    },
+    {
+      "name": "Caipirinha",
+      "liquorType": "Cachaça",
+      "ingredients": [
+        { "ingredient": "Cachaça", "amount": "2 oz" },
+        { "ingredient": "Lime", "amount": "Half, cut into wedges" },
+        { "ingredient": "Sugar", "amount": "2 tsp" }
+      ],
+      "instructions": "Muddle lime and sugar, add cachaça and ice, and stir."
+    },
+    {
+      "name": "Sazerac",
+      "liquorType": "Rye Whiskey",
+      "ingredients": [
+        { "ingredient": "Rye Whiskey", "amount": "2 oz" },
+        { "ingredient": "Absinthe", "amount": "Rinse" },
+        { "ingredient": "Sugar Cube", "amount": "1 cube" },
+        { "ingredient": "Peychaud’s Bitters", "amount": "2 dashes" }
+      ],
+      "instructions": "Rinse glass with absinthe, muddle sugar and bitters, add whiskey and ice, stir and strain."
+    },
+    {
+      "name": "Mint Julep",
+      "liquorType": "Bourbon",
+      "ingredients": [
+        { "ingredient": "Bourbon", "amount": "2.5 oz" },
+        { "ingredient": "Mint Leaves", "amount": "10 leaves" },
+        { "ingredient": "Simple Syrup", "amount": "0.5 oz" }
+      ],
+      "instructions": "Muddle mint with syrup, add bourbon and crushed ice, stir until frosty."
+    },
+    {
+      "name": "Godfather",
+      "liquorType": "Scotch",
+      "ingredients": [
+        { "ingredient": "Scotch", "amount": "1.5 oz" },
+        { "ingredient": "Amaretto", "amount": "0.5 oz" }
+      ],
+      "instructions": "Stir ingredients with ice and strain into a rocks glass."
+    },
+    {
+      "name": "Clover Club",
+      "liquorType": "Gin",
+      "ingredients": [
+        { "ingredient": "Gin", "amount": "1.5 oz" },
+        { "ingredient": "Lemon Juice", "amount": "0.5 oz" },
+        { "ingredient": "Raspberry Syrup", "amount": "0.5 oz" },
+        { "ingredient": "Egg White", "amount": "1" }
+      ],
+      "instructions": "Dry shake, then shake with ice and strain into a coupe."
+    },
+    {
+      "name": "Tom Collins",
+      "liquorType": "Gin",
+      "ingredients": [
+        { "ingredient": "Gin", "amount": "2 oz" },
+        { "ingredient": "Lemon Juice", "amount": "1 oz" },
+        { "ingredient": "Simple Syrup", "amount": "0.5 oz" }
+      ],
+      "instructions": "Shake, strain into a tall glass, and top with soda water."
+    },
+    {
+      "name": "Irish Coffee",
+      "liquorType": "Irish Whiskey",
+      "ingredients": [
+        { "ingredient": "Irish Whiskey", "amount": "1.5 oz" },
+        { "ingredient": "Hot Coffee", "amount": "4 oz" },
+        { "ingredient": "Brown Sugar", "amount": "1 tsp" },
+        { "ingredient": "Cream", "amount": "1 oz" }
+      ],
+      "instructions": "Stir whiskey, sugar, and coffee. Float whipped cream on top."
+    },
+    {
+      "name": "Painkiller",
+      "liquorType": "Rum",
+      "ingredients": [
+        { "ingredient": "Dark Rum", "amount": "2 oz" },
+        { "ingredient": "Pineapple Juice", "amount": "4 oz" },
+        { "ingredient": "Orange Juice", "amount": "1 oz" },
+        { "ingredient": "Coconut Cream", "amount": "1 oz" }
+      ],
+      "instructions": "Shake with ice and strain over crushed ice."
+    },
+    {
+      "name": "Boulevardier",
+      "liquorType": "Whiskey",
+      "ingredients": [
+        { "ingredient": "Bourbon", "amount": "1.5 oz" },
+        { "ingredient": "Campari", "amount": "1 oz" },
+        { "ingredient": "Sweet Vermouth", "amount": "1 oz" }
+      ],
+      "instructions": "Stir and strain into a coupe or rocks glass over ice."
+    },
+    {
+      "name": "Pisco Sour",
+      "liquorType": "Pisco",
+      "ingredients": [
+        { "ingredient": "Pisco", "amount": "2 oz" },
+        { "ingredient": "Lemon Juice", "amount": "1 oz" },
+        { "ingredient": "Simple Syrup", "amount": "0.75 oz" },
+        { "ingredient": "Egg White", "amount": "1" }
+      ],
+      "instructions": "Dry shake, then shake with ice and strain. Add bitters on top."
+    },
+    {
+      "name": "Singapore Sling",
+      "liquorType": "Gin",
+      "ingredients": [
+        { "ingredient": "Gin", "amount": "1.5 oz" },
+        { "ingredient": "Cherry Heering", "amount": "0.75 oz" },
+        { "ingredient": "Cointreau", "amount": "0.25 oz" },
+        { "ingredient": "Benedictine", "amount": "0.25 oz" },
+        { "ingredient": "Pineapple Juice", "amount": "4 oz" },
+        { "ingredient": "Lime Juice", "amount": "0.5 oz" },
+        { "ingredient": "Grenadine", "amount": "0.25 oz" }
+      ],
+      "instructions": "Shake with ice and strain into a tall glass over ice."
+    },
+    {
+      "name": "Sea Breeze",
+      "liquorType": "Vodka",
+      "ingredients": [
+        { "ingredient": "Vodka", "amount": "1.5 oz" },
+        { "ingredient": "Cranberry Juice", "amount": "3 oz" },
+        { "ingredient": "Grapefruit Juice", "amount": "1 oz" }
+      ],
+      "instructions": "Build in a highball glass with ice and stir."
+    },
+    {
+      "name": "Harvey Wallbanger",
+      "liquorType": "Vodka",
+      "ingredients": [
+        { "ingredient": "Vodka", "amount": "1.5 oz" },
+        { "ingredient": "Orange Juice", "amount": "4 oz" },
+        { "ingredient": "Galliano", "amount": "0.5 oz" }
+      ],
+      "instructions": "Build vodka and orange juice over ice, float Galliano on top."
+    },
+    {
+      "name": "Jack Rose",
+      "liquorType": "Apple Brandy",
+      "ingredients": [
+        { "ingredient": "Apple Brandy", "amount": "2 oz" },
+        { "ingredient": "Grenadine", "amount": "0.5 oz" },
+        { "ingredient": "Lemon Juice", "amount": "0.75 oz" }
+      ],
+      "instructions": "Shake with ice and strain into a coupe."
+    },
+    {
+      "name": "Vesper",
+      "liquorType": "Gin",
+      "ingredients": [
+        { "ingredient": "Gin", "amount": "3 oz" },
+        { "ingredient": "Vodka", "amount": "1 oz" },
+        { "ingredient": "Lillet Blanc", "amount": "0.5 oz" }
+      ],
+      "instructions": "Shake with ice and strain into a martini glass."
+    },
+    {
+      "name": "Bamboo",
+      "liquorType": "Sherry",
+      "ingredients": [
+        { "ingredient": "Dry Sherry", "amount": "1.5 oz" },
+        { "ingredient": "Dry Vermouth", "amount": "1.5 oz" },
+        { "ingredient": "Bitters", "amount": "1 dash" }
+      ],
+      "instructions": "Stir and strain into a chilled coupe."
+    },
+    {
+      "name": "Gin Fizz",
+      "liquorType": "Gin",
+      "ingredients": [
+        { "ingredient": "Gin", "amount": "2 oz" },
+        { "ingredient": "Lemon Juice", "amount": "1 oz" },
+        { "ingredient": "Simple Syrup", "amount": "0.75 oz" },
+        { "ingredient": "Soda Water", "amount": "Top" }
+      ],
+      "instructions": "Shake all but soda, strain into a glass, then top with soda."
+    },
+    {
+      "name": "Gold Rush",
+      "liquorType": "Whiskey",
+      "ingredients": [
+        { "ingredient": "Bourbon", "amount": "2 oz" },
+        { "ingredient": "Honey Syrup", "amount": "0.75 oz" },
+        { "ingredient": "Lemon Juice", "amount": "0.75 oz" }
+      ],
+      "instructions": "Shake with ice and strain into a rocks glass."
+    },
+    {
+      "name": "Last Word",
+      "liquorType": "Gin",
+      "ingredients": [
+        { "ingredient": "Gin", "amount": "0.75 oz" },
+        { "ingredient": "Green Chartreuse", "amount": "0.75 oz" },
+        { "ingredient": "Maraschino Liqueur", "amount": "0.75 oz" },
+        { "ingredient": "Lime Juice", "amount": "0.75 oz" }
+      ],
+      "instructions": "Shake with ice and strain into a coupe."
+    },
+    {
+      "name": "Hemingway Daiquiri",
+      "liquorType": "Rum",
+      "ingredients": [
+        { "ingredient": "White Rum", "amount": "2 oz" },
+        { "ingredient": "Grapefruit Juice", "amount": "0.75 oz" },
+        { "ingredient": "Lime Juice", "amount": "0.5 oz" },
+        { "ingredient": "Maraschino Liqueur", "amount": "0.5 oz" }
+      ],
+      "instructions": "Shake with ice and strain into a coupe."
+    },
+    {
+      "name": "Corpse Reviver #2",
+      "liquorType": "Gin",
+      "ingredients": [
+        { "ingredient": "Gin", "amount": "0.75 oz" },
+        { "ingredient": "Cointreau", "amount": "0.75 oz" },
+        { "ingredient": "Lillet Blanc", "amount": "0.75 oz" },
+        { "ingredient": "Lemon Juice", "amount": "0.75 oz" },
+        { "ingredient": "Absinthe", "amount": "Rinse" }
+      ],
+      "instructions": "Shake with ice and strain into an absinthe-rinsed coupe."
+    },
+    {
+      "name": "Bramble",
+      "liquorType": "Gin",
+      "ingredients": [
+        { "ingredient": "Gin", "amount": "2 oz" },
+        { "ingredient": "Lemon Juice", "amount": "1 oz" },
+        { "ingredient": "Simple Syrup", "amount": "0.5 oz" },
+        { "ingredient": "Creme de Mure", "amount": "0.5 oz" }
+      ],
+      "instructions": "Shake gin, lemon, and syrup. Pour over crushed ice and drizzle creme de mure."
+    },
+    {
+      "name": "Hurricane",
+      "liquorType": "Rum",
+      "ingredients": [
+        { "ingredient": "Dark Rum", "amount": "2 oz" },
+        { "ingredient": "Passion Fruit Syrup", "amount": "1 oz" },
+        { "ingredient": "Lemon Juice", "amount": "1 oz" }
+      ],
+      "instructions": "Shake with ice and strain into a tall glass."
+    },
+    {
+      "name": "Long Island Iced Tea",
+      "liquorType": "Mixed",
+      "ingredients": [
+        { "ingredient": "Vodka", "amount": "0.5 oz" },
+        { "ingredient": "Rum", "amount": "0.5 oz" },
+        { "ingredient": "Gin", "amount": "0.5 oz" },
+        { "ingredient": "Tequila", "amount": "0.5 oz" },
+        { "ingredient": "Triple Sec", "amount": "0.5 oz" },
+        { "ingredient": "Lemon Juice", "amount": "1 oz" },
+        { "ingredient": "Cola", "amount": "Top" }
+      ],
+      "instructions": "Shake all but cola. Pour into glass and top with cola."
+    },
+    {
+      "name": "Aperol Spritz",
+      "liquorType": "Aperitif",
+      "ingredients": [
+        { "ingredient": "Aperol", "amount": "3 oz" },
+        { "ingredient": "Prosecco", "amount": "2 oz" },
+        { "ingredient": "Soda Water", "amount": "1 oz" }
+      ],
+      "instructions": "Build in a wine glass with ice and garnish with orange."
+    },
+    {
+      "name": "Bellini",
+      "liquorType": "Sparkling Wine",
+      "ingredients": [
+        { "ingredient": "Peach Purée", "amount": "1 oz" },
+        { "ingredient": "Prosecco", "amount": "4 oz" }
+      ],
+      "instructions": "Add peach purée to glass, top slowly with Prosecco."
+    },
+    {
+      "name": "Mimosa",
+      "liquorType": "Sparkling Wine",
+      "ingredients": [
+        { "ingredient": "Champagne", "amount": "2 oz" },
+        { "ingredient": "Orange Juice", "amount": "2 oz" }
+      ],
+      "instructions": "Add chilled orange juice to flute and top with Champagne."
+    },
+    {
+      "name": "Cuba Libre",
+      "liquorType": "Rum",
+      "ingredients": [
+        { "ingredient": "Rum", "amount": "2 oz" },
+        { "ingredient": "Cola", "amount": "4 oz" },
+        { "ingredient": "Lime", "amount": "Wedge" }
+      ],
+      "instructions": "Build rum and cola over ice and squeeze lime wedge."
+    },
+    {
+      "name": "Amaretto Sour",
+      "liquorType": "Liqueur",
+      "ingredients": [
+        { "ingredient": "Amaretto", "amount": "1.5 oz" },
+        { "ingredient": "Lemon Juice", "amount": "1 oz" },
+        { "ingredient": "Simple Syrup", "amount": "0.5 oz" }
+      ],
+      "instructions": "Shake ingredients with ice and strain into a rocks glass."
+    },
+    {
+      "name": "Bourbon Smash",
+      "liquorType": "Whiskey",
+      "ingredients": [
+        { "ingredient": "Bourbon", "amount": "2 oz" },
+        { "ingredient": "Lemon Wedges", "amount": "2" },
+        { "ingredient": "Mint", "amount": "Handful" },
+        { "ingredient": "Simple Syrup", "amount": "0.75 oz" }
+      ],
+      "instructions": "Muddle lemon and mint, add bourbon and syrup, shake and strain over ice."
+    },
+    {
+      "name": "Rob Roy",
+      "liquorType": "Scotch",
+      "ingredients": [
+        { "ingredient": "Scotch", "amount": "2 oz" },
+        { "ingredient": "Sweet Vermouth", "amount": "1 oz" },
+        { "ingredient": "Bitters", "amount": "2 dashes" }
+      ],
+      "instructions": "Stir with ice and strain into a coupe."
+    },
+    {
+      "name": "Vieux Carré",
+      "liquorType": "Whiskey",
+      "ingredients": [
+        { "ingredient": "Rye Whiskey", "amount": "1 oz" },
+        { "ingredient": "Cognac", "amount": "1 oz" },
+        { "ingredient": "Sweet Vermouth", "amount": "1 oz" },
+        { "ingredient": "Benedictine", "amount": "0.25 oz" },
+        { "ingredient": "Bitters", "amount": "2 dashes" }
+      ],
+      "instructions": "Stir with ice and strain into a rocks glass."
+    },
+    {
+      "name": "Paper Plane",
+      "liquorType": "Whiskey",
+      "ingredients": [
+        { "ingredient": "Bourbon", "amount": "0.75 oz" },
+        { "ingredient": "Aperol", "amount": "0.75 oz" },
+        { "ingredient": "Amaro Nonino", "amount": "0.75 oz" },
+        { "ingredient": "Lemon Juice", "amount": "0.75 oz" }
+      ],
+      "instructions": "Shake with ice and strain into a coupe."
+    },
+    {
+      "name": "Gin Rickey",
+      "liquorType": "Gin",
+      "ingredients": [
+        { "ingredient": "Gin", "amount": "2 oz" },
+        { "ingredient": "Lime Juice", "amount": "0.5 oz" },
+        { "ingredient": "Soda Water", "amount": "Top" }
+      ],
+      "instructions": "Build over ice and top with soda."
+    },
+    {
+      "name": "Rum Punch",
+      "liquorType": "Rum",
+      "ingredients": [
+        { "ingredient": "Rum", "amount": "2 oz" },
+        { "ingredient": "Pineapple Juice", "amount": "2 oz" },
+        { "ingredient": "Orange Juice", "amount": "1 oz" },
+        { "ingredient": "Grenadine", "amount": "Splash" }
+      ],
+      "instructions": "Shake and strain into a tall glass with ice."
+    },
+    {
+      "name": "Zombie",
+      "liquorType": "Rum",
+      "ingredients": [
+        { "ingredient": "Light Rum", "amount": "1 oz" },
+        { "ingredient": "Dark Rum", "amount": "1 oz" },
+        { "ingredient": "Overproof Rum", "amount": "0.5 oz" },
+        { "ingredient": "Pineapple Juice", "amount": "2 oz" },
+        { "ingredient": "Lime Juice", "amount": "0.5 oz" },
+        { "ingredient": "Grenadine", "amount": "0.25 oz" }
+      ],
+      "instructions": "Shake all ingredients except overproof rum. Float overproof rum on top."
+    },
+    {
+      "name": "Cranberry Mule",
+      "liquorType": "Vodka",
+      "ingredients": [
+        { "ingredient": "Vodka", "amount": "2 oz" },
+        { "ingredient": "Cranberry Juice", "amount": "2 oz" },
+        { "ingredient": "Ginger Beer", "amount": "4 oz" },
+        { "ingredient": "Lime Juice", "amount": "0.5 oz" }
+      ],
+      "instructions": "Build ingredients in a mule mug with ice."
+    },
+    {
+      "name": "Gin Basil Smash",
+      "liquorType": "Gin",
+      "ingredients": [
+        { "ingredient": "Gin", "amount": "2 oz" },
+        { "ingredient": "Lemon Juice", "amount": "1 oz" },
+        { "ingredient": "Simple Syrup", "amount": "0.75 oz" },
+        { "ingredient": "Basil Leaves", "amount": "6" }
+      ],
+      "instructions": "Muddle basil, add other ingredients, shake with ice and strain."
+    },
+    {
+      "name": "Southside",
+      "liquorType": "Gin",
+      "ingredients": [
+        { "ingredient": "Gin", "amount": "2 oz" },
+        { "ingredient": "Lime Juice", "amount": "1 oz" },
+        { "ingredient": "Simple Syrup", "amount": "0.75 oz" },
+        { "ingredient": "Mint Leaves", "amount": "6" }
+      ],
+      "instructions": "Shake with ice and fine-strain into a coupe."
+    },
+    {
+      "name": "Planter’s Punch",
+      "liquorType": "Rum",
+      "ingredients": [
+        { "ingredient": "Dark Rum", "amount": "2 oz" },
+        { "ingredient": "Lime Juice", "amount": "1 oz" },
+        { "ingredient": "Grenadine", "amount": "0.5 oz" },
+        { "ingredient": "Simple Syrup", "amount": "0.5 oz" }
+      ],
+      "instructions": "Shake with ice and strain over fresh ice."
+    },
+    {
+      "name": "White Russian",
+      "liquorType": "Vodka",
+      "ingredients": [
+        { "ingredient": "Vodka", "amount": "2 oz" },
+        { "ingredient": "Coffee Liqueur", "amount": "1 oz" },
+        { "ingredient": "Cream", "amount": "1 oz" }
+      ],
+      "instructions": "Build in a rocks glass over ice and stir."
+    },
+    {
+      "name": "Black Russian",
+      "liquorType": "Vodka",
+      "ingredients": [
+        { "ingredient": "Vodka", "amount": "2 oz" },
+        { "ingredient": "Coffee Liqueur", "amount": "1 oz" }
+      ],
+      "instructions": "Build over ice in a rocks glass."
+    },
+    {
+      "name": "Blue Lagoon",
+      "liquorType": "Vodka",
+      "ingredients": [
+        { "ingredient": "Vodka", "amount": "1.5 oz" },
+        { "ingredient": "Blue Curaçao", "amount": "1 oz" },
+        { "ingredient": "Lemonade", "amount": "4 oz" }
+      ],
+      "instructions": "Build in a tall glass with ice."
+    },
+    {
+      "name": "Salty Dog",
+      "liquorType": "Vodka",
+      "ingredients": [
+        { "ingredient": "Vodka", "amount": "2 oz" },
+        { "ingredient": "Grapefruit Juice", "amount": "4 oz" }
+      ],
+      "instructions": "Serve over ice in a salt-rimmed glass."
+    },
+    {
+      "name": "Gin Gimlet",
+      "liquorType": "Gin",
+      "ingredients": [
+        { "ingredient": "Gin", "amount": "2 oz" },
+        { "ingredient": "Lime Juice", "amount": "0.75 oz" },
+        { "ingredient": "Simple Syrup", "amount": "0.5 oz" }
+      ],
+      "instructions": "Shake with ice and strain into a chilled coupe."
+    },
+    {
+      "name": "Porto Flip",
+      "liquorType": "Brandy",
+      "ingredients": [
+        { "ingredient": "Brandy", "amount": "1 oz" },
+        { "ingredient": "Port Wine", "amount": "1.5 oz" },
+        { "ingredient": "Egg Yolk", "amount": "1" }
+      ],
+      "instructions": "Shake heavily with ice and strain into a coupe."
+    },
+    {
+      "name": "Between the Sheets",
+      "liquorType": "Brandy",
+      "ingredients": [
+        { "ingredient": "Brandy", "amount": "1 oz" },
+        { "ingredient": "Rum", "amount": "1 oz" },
+        { "ingredient": "Triple Sec", "amount": "1 oz" },
+        { "ingredient": "Lemon Juice", "amount": "0.5 oz" }
+      ],
+      "instructions": "Shake with ice and strain into a coupe."
+    }
+  ]
+  
