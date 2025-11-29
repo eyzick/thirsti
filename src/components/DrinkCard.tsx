@@ -9,7 +9,7 @@ interface DrinkCardProps {
   missingIngredients: Ingredient[];
 }
 
-export const DrinkCard: React.FC<DrinkCardProps> = ({ drink, ownedIngredients, missingIngredients }) => {
+export const DrinkCard: React.FC<DrinkCardProps> = ({ drink, missingIngredients }) => {
   const [isFlipped, setIsFlipped] = useState(false);
   const isMakeable = missingIngredients.length === 0;
 
